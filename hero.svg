@@ -1,0 +1,17 @@
+﻿<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="36" fill="#FAF1E4"/>
+  <rect x="70" y="70" width="1060" height="760" rx="32" fill="#FFF9F2"/>
+  <circle cx="980" cy="220" r="130" fill="#E6CDA8" fill-opacity="0.55"/>
+  <circle cx="180" cy="690" r="170" fill="#D8A771" fill-opacity="0.25"/>
+  <rect x="180" y="250" width="330" height="390" rx="48" fill="#F1E2D0"/>
+  <rect x="240" y="200" width="220" height="320" rx="40" fill="#6F4E37"/>
+  <rect x="280" y="240" width="140" height="190" rx="26" fill="#C89B6D"/>
+  <path d="M255 345C255 292.352 295.352 252 348 252H374C426.648 252 467 292.352 467 345V380H255V345Z" fill="#8B6444"/>
+  <rect x="650" y="180" width="290" height="410" rx="34" fill="#FFFDF8" stroke="#D7BE97" stroke-width="4"/>
+  <rect x="700" y="244" width="188" height="220" rx="24" fill="#F0E5D7"/>
+  <rect x="730" y="218" width="128" height="170" rx="20" fill="#FFFFFF"/>
+  <path d="M720 490C720 441.026 758.026 403 807 403H825C873.974 403 912 441.026 912 490V540H720V490Z" fill="#6F4E37"/>
+  <rect x="160" y="660" width="250" height="32" rx="16" fill="#6F4E37" fill-opacity="0.12"/>
+  <rect x="720" y="630" width="220" height="24" rx="12" fill="#D7BE97"/>
+  <rect x="720" y="670" width="170" height="24" rx="12" fill="#E6D4BE"/>
+</svg>
