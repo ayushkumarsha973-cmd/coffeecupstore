@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | CoffeeCup Store</title>
+  <meta name="description" content="Shop coffee cups, cappuccino sets, and gift bundles at CoffeeCup Store." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <p>Free shipping on orders over ₹999 • 10% off your first order</p>
+  </header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">Coffee<span>Cup</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" aria-current="page">Shop</a></li>
+      <li><a href="index.html#collections">Collections</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="booking.html">Book a table</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-link" aria-label="Search">⌕</a>
+      <a href="#" class="icon-link" aria-label="Wishlist">♡</a>
+      <a href="cart.html" class="icon-link cart-link" aria-label="Cart">
+        🛍
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section class="section products-section">
+      <div class="section-heading">
+        <p class="eyebrow">The CoffeeCup collection</p>
+        <h1 id="shop-title">Shop all</h1>
+        <p>Thoughtful cups and sets for slow mornings and everyday coffee rituals.</p>
+        <div class="shop-categories" aria-label="Shop categories">
+          <a href="shop.html">All</a>
+          <a href="shop.html?category=mugs">Mugs</a>
+          <a href="shop.html?category=glass">Glassware</a>
+          <a href="shop.html?category=gifts">Gifts</a>
+          <a href="shop.html?category=drinks">Coffee drinks</a>
+          <a href="shop.html?category=beans">Coffee beans</a>
+        </div>
+      </div>
+      <section class="recommendation-card" aria-labelledby="recommendation-title">
+        <div>
+          <p class="eyebrow">Not sure what to try?</p>
+          <h2 id="recommendation-title">Find your coffee</h2>
+        </div>
+        <label for="coffee-mood">Choose what sounds good</label>
+        <select id="coffee-mood">
+          <option value="smooth">Smooth and creamy</option>
+          <option value="bold">Bold and rich</option>
+          <option value="refreshing">Cold and refreshing</option>
+        </select>
+        <p id="coffee-recommendation" aria-live="polite">Try our Vanilla Latte — smooth, creamy, and easy to enjoy.</p>
+      </section>
+      <div class="product-grid">
+        <article class="product-card" data-category="mugs">
+          <img src="images/ribbed-ceramic-mug.png" alt="Ribbed ivory ceramic coffee mug with a brown rim" />
+          <div class="product-info">
+            <h3>Ribbed Ceramic Mug</h3>
+            <p>Ivory ribbed ceramic • Brown rim</p>
+            <div class="product-footer"><span>₹699</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/artisan-latte-cup.png" alt="Latte served in a two-tone ceramic cup" />
+          <div class="product-info">
+            <h3>Artisan Latte Cup</h3>
+            <p>Two-tone ceramic • Latte art ready</p>
+            <div class="product-footer"><span>₹899</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/signature-black-latte.png" alt="Latte art served in a glossy black ceramic cup" />
+          <div class="product-info">
+            <h3>Midnight Latte Cup</h3>
+            <p>Glossy black ceramic • Latte art</p>
+            <div class="product-footer"><span>₹799</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/classic-cream-latte.png" alt="Cream ceramic cup of cappuccino dusted with cinnamon" />
+          <div class="product-info">
+            <h3>Cream Cappuccino Cup</h3>
+            <p>Soft ivory ceramic • Cappuccino</p>
+            <div class="product-footer"><span>₹999</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/sunday-cappuccino-set.jpg" alt="Cappuccino in a white cup and saucer with a pastry" />
+          <div class="product-info">
+            <h3>Sunday Cappuccino Set</h3>
+            <p>Porcelain cup &amp; saucer • Café-inspired</p>
+            <div class="product-footer"><span>₹1,099</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/espresso-bean-cup.jpg" alt="Espresso served in a white cup and saucer with coffee beans" />
+          <div class="product-info">
+            <h3>Espresso Ritual Cup</h3>
+            <p>Classic porcelain • Espresso &amp; saucer</p>
+            <div class="product-footer"><span>₹699</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="mugs">
+          <img src="images/barista-art-latte.jpg" alt="Latte with decorative coffee art served in a white cup" />
+          <div class="product-info">
+            <h3>Barista Art Latte Cup</h3>
+            <p>White ceramic • A café-style favourite</p>
+            <div class="product-footer"><span>₹899</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="gifts">
+          <img src="images/product-1.svg" alt="Morning Brew gift set" />
+          <div class="product-info">
+            <h3>Morning Brew Set</h3>
+            <p>Gift bundle • Premium gift box</p>
+            <div class="product-footer"><span>₹1,699</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="glass gifts">
+          <img class="product-image-contain" src="images/glass-coffee-brewer.png" alt="Glass coffee brewer gift set" />
+          <div class="product-info">
+            <h3>Glass Coffee Brewer Set</h3>
+            <p>Glass brewer • Gift-ready set</p>
+            <label class="drink-choice-label" for="drink-choice">Choose a drink</label>
+            <select class="drink-choice" id="drink-choice">
+              <option value="Black coffee">Black coffee</option>
+              <option value="Latte">Latte</option>
+              <option value="Cappuccino">Cappuccino</option>
+              <option value="Cold coffee">Cold coffee</option>
+            </select>
+            <div class="product-footer"><span>₹1,499</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="drinks">
+          <img src="images/classic-cream-latte.png" alt="Fresh vanilla latte in a ceramic cup" />
+          <div class="product-info">
+            <h3>Vanilla Latte</h3>
+            <p>Espresso, steamed milk, and vanilla</p>
+            <label class="drink-choice-label" for="vanilla-size">Choose a size</label>
+            <select class="product-variant" id="vanilla-size" data-option-label="Size">
+              <option value="Small" data-price="140">Small — ₹140</option>
+              <option value="Medium" data-price="180" selected>Medium — ₹180</option>
+              <option value="Large" data-price="220">Large — ₹220</option>
+            </select>
+            <div class="product-footer"><span>₹180</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="drinks">
+          <img src="images/signature-black-latte.png" alt="Rich espresso coffee" />
+          <div class="product-info">
+            <h3>Classic Americano</h3>
+            <p>Double espresso topped with hot water</p>
+            <label class="drink-choice-label" for="americano-size">Choose a size</label>
+            <select class="product-variant" id="americano-size" data-option-label="Size">
+              <option value="Small" data-price="120">Small — ₹120</option>
+              <option value="Medium" data-price="150" selected>Medium — ₹150</option>
+              <option value="Large" data-price="180">Large — ₹180</option>
+            </select>
+            <div class="product-footer"><span>₹150</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="drinks">
+          <img src="images/barista-art-latte.jpg" alt="Iced coffee with milk" />
+          <div class="product-info">
+            <h3>Iced Mocha</h3>
+            <p>Chilled espresso, milk, and chocolate</p>
+            <label class="drink-choice-label" for="mocha-size">Choose a size</label>
+            <select class="product-variant" id="mocha-size" data-option-label="Size">
+              <option value="Small" data-price="160">Small — ₹160</option>
+              <option value="Medium" data-price="200" selected>Medium — ₹200</option>
+              <option value="Large" data-price="240">Large — ₹240</option>
+            </select>
+            <div class="product-footer"><span>₹200</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+        <article class="product-card" data-category="beans">
+          <img src="images/espresso-bean-cup.jpg" alt="Coffee beans for home brewing" />
+          <div class="product-info">
+            <h3>House Blend Coffee Beans</h3>
+            <p>Medium roast • Chocolate and caramel notes</p>
+            <label class="drink-choice-label" for="beans-weight">Choose a bag weight</label>
+            <select class="product-variant" id="beans-weight" data-option-label="Weight">
+              <option value="250 g" data-price="399">250 g — ₹399</option>
+              <option value="500 g" data-price="749" selected>500 g — ₹749</option>
+              <option value="1 kg" data-price="1399">1 kg — ₹1,399</option>
+            </select>
+            <div class="product-footer"><span>₹749</span><button class="add-to-cart" type="button">Add to cart</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>© <span id="year"></span> CoffeeCup Store. Crafted for cozy living.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

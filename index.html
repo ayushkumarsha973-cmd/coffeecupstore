@@ -1,0 +1,243 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoffeeCup Store</title>
+  <meta name="description" content="CoffeeCup Store - premium coffee cups and glassware." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <p>Free shipping on orders over ₹999 • 10% off your first order</p>
+  </header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">Coffee<span>Cup</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="booking.html">Book a table</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-link" aria-label="Search">⌕</a>
+      <a href="#" class="icon-link" aria-label="Wishlist">♡</a>
+      <a href="cart.html" class="icon-link cart-link" aria-label="Cart">
+        🛍
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Curated home essentials</p>
+        <h1>Elevate every sip with premium glassware.</h1>
+        <p>Discover stylish coffee cups, elegant glassware, and gift-ready tableware made for modern living.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="shop.html">Shop now</a>
+          <a class="btn btn-secondary" href="#collections">Explore collection</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>10k+</strong>
+            <span>Happy customers</span>
+          </div>
+          <div>
+            <strong>500+</strong>
+            <span>Products</span>
+          </div>
+          <div>
+            <strong>4.9★</strong>
+            <span>Average rating</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-card">
+          <img src="images/hero.svg" alt="Elegant coffee cup display" />
+        </div>
+      </div>
+    </section>
+    <section id="collections" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Shop by category</p>
+        <h2>Collections designed for every table.</h2>
+      </div>
+      <div class="card-grid">
+        <a class="info-card" href="shop.html?category=mugs">
+          <img src="images/ribbed-ceramic-mug.png" alt="Ribbed ivory ceramic coffee mug" />
+          <h3>Coffee Mugs</h3>
+          <p>Soft curves and comfortable handles for daily use.</p>
+        </a>
+        <a class="info-card" href="shop.html?category=glass">
+          <img src="images/glass-coffee-brewer.png" alt="Glass coffee brewer ready for a fresh drink" />
+          <h3>Glass Cups</h3>
+          <p>Clear, elegant glassware for special moments.</p>
+        </a>
+        <a class="info-card" href="shop.html?category=gifts">
+          <img src="images/glass-coffee-brewer.png" alt="Glass coffee brewer gift set" />
+          <h3>Gift Sets</h3>
+          <p>Beautiful bundles ready to give as a premium gift.</p>
+        </a>
+      </div>
+    </section>
+    <section id="featured" class="section products-section">
+      <div class="section-heading">
+        <p class="eyebrow">Best sellers</p>
+        <h2>Our most-loved pieces</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="images/artisan-latte-cup.png" alt="Latte served in a two-tone ceramic cup" />
+          <div class="product-info">
+            <h3>Artisan Latte Cup</h3>
+            <p>Two-tone ceramic • Latte art ready</p>
+            <div class="product-footer">
+              <span>₹899</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/signature-black-latte.png" alt="Latte art served in a glossy black ceramic cup" />
+          <div class="product-info">
+            <h3>Midnight Latte Cup</h3>
+            <p>Glossy black ceramic • Latte art</p>
+            <div class="product-footer">
+              <span>₹799</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/classic-cream-latte.png" alt="Cream ceramic cup of cappuccino dusted with cinnamon" />
+          <div class="product-info">
+            <h3>Cream Cappuccino Cup</h3>
+            <p>Soft ivory ceramic • Cappuccino</p>
+            <div class="product-footer">
+              <span>₹999</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/sunday-cappuccino-set.jpg" alt="Cappuccino in a white cup and saucer with a pastry" />
+          <div class="product-info">
+            <h3>Sunday Cappuccino Set</h3>
+            <p>Porcelain cup &amp; saucer • Café-inspired</p>
+            <div class="product-footer">
+              <span>₹1,099</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/espresso-bean-cup.jpg" alt="Espresso served in a white cup and saucer with coffee beans" />
+          <div class="product-info">
+            <h3>Espresso Ritual Cup</h3>
+            <p>Classic porcelain • Espresso &amp; saucer</p>
+            <div class="product-footer">
+              <span>₹699</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/barista-art-latte.jpg" alt="Latte with decorative coffee art served in a white cup" />
+          <div class="product-info">
+            <h3>Barista Art Latte Cup</h3>
+            <p>White ceramic • A café-style favourite</p>
+            <div class="product-footer">
+              <span>₹899</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="images/product-1.svg" alt="Morning Brew Set" />
+          <div class="product-info">
+            <h3>Morning Brew Set</h3>
+            <p>Gift bundle • Premium gift box</p>
+            <div class="product-footer">
+              <span>₹1,699</span>
+              <button class="add-to-cart" type="button">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="section experience-section">
+      <div class="section-heading">
+        <p class="eyebrow">Why choose us</p>
+        <h2>A premium experience from browse to delivery.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Fast delivery</h3>
+          <p>Quick dispatch and secure packing across India.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Handpicked quality</h3>
+          <p>Each product is checked for comfort, finish, and durability.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Easy returns</h3>
+          <p>Simple exchange support whenever your order needs a second look.</p>
+        </article>
+      </div>
+      <div class="booking-callout">
+        <div>
+          <p class="eyebrow">Visit our café</p>
+          <h2>Make room for a slow coffee.</h2>
+          <p>Choose your day, time, and party size to request a table.</p>
+        </div>
+        <a class="btn btn-primary" href="booking.html">Book a table</a>
+      </div>
+    </section>
+    <section class="section testimonial-section">
+      <div class="section-heading">
+        <p class="eyebrow">Customer love</p>
+        <h2>What our customers say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <p>“The mug feels luxurious and the packaging was beautiful.”</p>
+          <strong>— Priya S.</strong>
+        </article>
+        <article class="testimonial-card">
+          <p>“Perfect for gifting. The quality looks expensive and premium.”</p>
+          <strong>— Rahul M.</strong>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section newsletter-section">
+      <div class="newsletter-card">
+        <div>
+          <p class="eyebrow">Stay inspired</p>
+          <h2>Join our newsletter for new arrivals and offers.</h2>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>© <span id="year"></span> CoffeeCup Store. Crafted for cozy living.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

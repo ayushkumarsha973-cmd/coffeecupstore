@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart | CoffeeCup Store</title>
+  <meta name="description" content="Review the items in your CoffeeCup Store cart." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar"><p>Free shipping on orders over ₹999 • 10% off your first order</p></header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">Coffee<span>Cup</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li>
+      <li><a href="booking.html">Book a table</a></li><li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-link" aria-label="Search">⌕</a><a href="#" class="icon-link" aria-label="Wishlist">♡</a>
+      <a href="cart.html" class="icon-link cart-link" aria-label="Cart">🛍 <span class="cart-count">0</span></a>
+    </div>
+  </nav>
+  <main class="flow-main">
+    <section class="flow-heading">
+      <p class="eyebrow">Your order</p>
+      <h1>Your shopping cart</h1>
+      <p>Review your items and quantities before continuing.</p>
+    </section>
+    <div id="cart-page" class="cart-page-layout" aria-live="polite"></div>
+  </main>
+  <footer class="footer"><p>© <span id="year"></span> CoffeeCup Store. Crafted for cozy living.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

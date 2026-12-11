@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | CoffeeCup Store</title>
+  <meta name="description" content="Enter delivery details for your CoffeeCup Store order." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar"><p>Free shipping on orders over ₹999 • 10% off your first order</p></header>
+  <nav class="navbar">
+    <a href="index.html" class="brand">Coffee<span>Cup</span></a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li>
+      <li><a href="booking.html">Book a table</a></li><li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="icon-link" aria-label="Search">⌕</a><a href="#" class="icon-link" aria-label="Wishlist">♡</a>
+      <a href="cart.html" class="icon-link cart-link" aria-label="Cart">🛍 <span class="cart-count">0</span></a>
+    </div>
+  </nav>
+  <main class="flow-main">
+    <section class="flow-heading">
+      <p class="eyebrow">Almost there</p>
+      <h1>Delivery details</h1>
+      <p>Enter where you would like your order delivered.</p>
+    </section>
+    <div id="checkout-empty" class="notice-card" hidden>
+      <p>Your cart is empty. Add something before checkout.</p><a class="btn btn-primary" href="shop.html">Browse the shop</a>
+    </div>
+    <div id="checkout-success" class="notice-card success-card" role="status" hidden></div>
+    <div id="checkout-content" class="checkout-layout">
+      <form id="checkout-form" class="form-card">
+        <h2>Contact and delivery</h2>
+        <div class="form-grid">
+          <label>Full name<input name="name" autocomplete="name" required /></label>
+          <label>Phone number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" title="Enter a 10-digit mobile number" required /></label>
+          <label class="form-span">Email address<input name="email" type="email" autocomplete="email" required /></label>
+          <label class="form-span">Street address<input name="address" autocomplete="street-address" required /></label>
+          <label>City<input name="city" autocomplete="address-level2" required /></label>
+          <label>State<input name="state" autocomplete="address-level1" required /></label>
+          <label>PIN code<input name="postalCode" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" required /></label>
+          <label class="form-span">Order note (optional)<textarea name="note" rows="3" placeholder="Delivery instructions"></textarea></label>
+        </div>
+        <fieldset class="payment-options">
+          <legend>Payment preference</legend>
+          <label><input type="radio" name="payment" value="Cash on delivery (demo)" checked /> Cash on delivery</label>
+          <p>Demo only: no payment will be collected and no order will be sent to a store.</p>
+        </fieldset>
+        <button class="checkout-button" type="submit">Preview order details</button>
+      </form>
+      <aside id="checkout-summary" class="form-card order-summary">
+        <h2>Order summary</h2>
+        <div id="checkout-items"></div>
+        <div class="summary-total"><span>Subtotal</span><strong id="checkout-total">₹0</strong></div>
+        <p>Delivery charges, if any, are not included in this demo.</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer"><p>© <span id="year"></span> CoffeeCup Store. Crafted for cozy living.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
